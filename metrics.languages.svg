@@ -33,14 +33,14 @@
         </div>
       </div>
 
-<pre><div class="stdin"><span class="ps1-path">samyferhat@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [#####               ] 24.58%
-<b>PYTHON      </b> [#####               ] 24.43%
-<b>GDSCRIPT    </b> [#####               ] 23.84%
-<b>DART        </b> [###                 ] 12.23%
-<b>JAVASCRIPT  </b> [#                   ] 4.16 %
-<b>PLPGSQL     </b> [#                   ] 3.69 %
-<b>SWIFT       </b> [#                   ] 3.61 %
-<b>KOTLIN      </b> [#                   ] 3.46 %
+<pre><div class="stdin"><span class="ps1-path">samyferhat@metrics</span>:<span class="ps1-location">~</span># locale</div><div class="stdout"><b>TYPESCRIPT  </b> [######              ] 25.08%
+<b>PYTHON      </b> [#####               ] 24.51%
+<b>GDSCRIPT    </b> [#####               ] 23.57%
+<b>DART        </b> [###                 ] 12.09%
+<b>JAVASCRIPT  </b> [#                   ] 4.11 %
+<b>PLPGSQL     </b> [#                   ] 3.66 %
+<b>SWIFT       </b> [#                   ] 3.56 %
+<b>KOTLIN      </b> [#                   ] 3.42 %
 </div>
 <div class="stdin"><span class="ps1-path">samyferhat@metrics</span>:<span class="ps1-location">~</span># ncal -MB5</div><div class="stdout"><div class="isocalendar">
             <svg version="1.1" xmlns="http://www.w3.org/2000/svg" style="margin-top: -130px;" viewBox="0,0 480,170">
@@ -980,9 +980,14 @@
                       <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                       <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.2272727272727275 0,2.2272727272727275 z"/>
                       <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.2272727272727275 1.7,3.2272727272727275 z"/>
+                    </g>
+                    <g transform="translate(-5.1, 7.2272727272727275)">
+                      <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                      <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.772727272727273 0,2.772727272727273 z"/>
+                      <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.772727272727273 1.7,3.772727272727273 z"/>
                     </g></g></g></svg></div>
-<b>    1</b> consecutive day with commits
-<b>~2.62</b> commits per day in average
+<b>    2</b> consecutive days with commits
+<b>~2.68</b> commits per day in average
 </div>
 
 
